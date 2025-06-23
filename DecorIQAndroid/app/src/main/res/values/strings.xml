@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">DecorIQ</string>
+
+    <!-- Bottom Navigation Menu Titles -->
+    <string name="title_home">Home</string>
+    <string name="title_new_design">New Design</string> <!-- Or "Scan", "Create" -->
+    <string name="title_layouts">Layouts</string>
+    <string name="title_cart">Cart</string>
+    <string name="title_profile">Profile</string> <!-- Optional for MVP -->
+
+    <!-- Placeholder screen titles / labels -->
+    <string name="label_style_quiz">Style Quiz</string>
+    <string name="label_room_input">Room Details</string>
+    <string name="label_moodboard">Moodboard</string>
+
+    <!-- General UI labels -->
+    <string name="label_next">Next</string>
+    <string name="label_skip">Skip</string>
+    <string name="label_save">Save</string>
+    <string name="label_edit">Edit</string>
+    <string name="label_delete">Delete</string>
+    <string name="label_add_to_cart">Add to Cart</string>
+    <string name="label_view_product">View Product</string>
+
+    <!-- Content Descriptions for images/icons (Accessibility) -->
+    <string name="cd_decoriq_logo">DecorIQ Logo</string>
+    <string name="cd_style_image">Style example image</string>
+    <string name="cd_product_image">Product image</string>
+    <string name="cd_add_button">Add button</string>
+    <string name="cd_remove_button">Remove button</string>
+
+</resources>

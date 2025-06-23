@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+
+    <item
+        android:id="@+id/homeFragment"
+        android:icon="@drawable/ic_home_24" <!-- Placeholder, needs actual icon -->
+        android:title="@string/title_home" />
+
+    <item
+        android:id="@+id/layoutsFragment"
+        android:icon="@drawable/ic_layouts_24" <!-- Placeholder, needs actual icon -->
+        android:title="@string/title_layouts" />
+
+    <!-- Central item - could be for "New Design" or "Scan".
+         This might be better as a FloatingActionButton (FAB)
+         depending on the desired UX, but for a basic BottomNav, it's an item. -->
+    <item
+        android:id="@+id/newDesignPlaceholderFragment" <!-- This ID will need a corresponding fragment in nav_graph -->
+        android:icon="@drawable/ic_add_circle_24" <!-- Placeholder, needs actual icon -->
+        android:title="@string/title_new_design" />
+
+    <item
+        android:id="@+id/cartFragment"
+        android:icon="@drawable/ic_cart_24" <!-- Placeholder, needs actual icon -->
+        android:title="@string/title_cart" />
+
+    <item
+        android:id="@+id/profileFragment"
+        android:icon="@drawable/ic_profile_24" <!-- Placeholder, needs actual icon -->
+        android:title="@string/title_profile" />
+
+</menu>
