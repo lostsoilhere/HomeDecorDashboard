@@ -1,0 +1,89 @@
+// DecorIQAndroid/app/build.gradle
+plugins {
+    id 'com.android.application'
+    id 'org.jetbrains.kotlin.android'
+    // Add Kotlin Kapt for annotation processing (e.g., for Dagger Hilt or Room)
+    id 'kotlin-kapt'
+    // Hilt for Dependency Injection (optional for now, but good for structure)
+    // id 'dagger.hilt.android.plugin'
+}
+
+android {
+    namespace 'com.decoriq'
+    compileSdk 34 // Target latest stable SDK
+
+    defaultConfig {
+        applicationId "com.decoriq"
+        minSdk 24 // Android 7.0 (Nougat) - balances features and device reach
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+
+        testInstrumentationRunner "androidx.test.runner.AndroidJUnitRunner"
+        vectorDrawables {
+            useSupportLibrary true
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false // Enable for production builds
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+        debug {
+            applicationIdSuffix ".debug"
+            debuggable true
+        }
+    }
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+    kotlinOptions {
+        jvmTarget = '1.8'
+    }
+    buildFeatures {
+        viewBinding true // Enables ViewBinding
+        // dataBinding true // Alternative to ViewBinding, more powerful
+        // compose true // If we were using Jetpack Compose
+    }
+    // composeOptions { // If using Jetpack Compose
+    //     kotlinCompilerExtensionVersion '1.5.3' // Use appropriate version
+    // }
+    packagingOptions {
+        resources {
+            excludes += '/META-INF/{AL2.0,LGPL2.1}'
+        }
+    }
+}
+
+dependencies {
+    // Core Kotlin & AndroidX
+    implementation 'androidx.core:core-ktx:1.12.0' // Updated to a recent version
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+    implementation 'com.google.android.material:material:1.11.0' // Material Design Components
+    implementation 'androidx.constraintlayout:constraintlayout:2.1.4'
+    implementation 'androidx.lifecycle:lifecycle-livedata-ktx:2.7.0'
+    implementation 'androidx.lifecycle:lifecycle-viewmodel-ktx:2.7.0'
+
+    // Navigation Component
+    implementation 'androidx.navigation:navigation-fragment-ktx:2.7.7'
+    implementation 'androidx.navigation:navigation-ui-ktx:2.7.7'
+
+    // Coroutines for asynchronous programming
+    implementation 'org.jetbrains.kotlinx:kotlinx-coroutines-android:1.7.3' // Check for latest
+
+    // Hilt for Dependency Injection (Optional for initial setup, uncomment if used)
+    // implementation "com.google.dagger:hilt-android:2.48"
+    // kapt "com.google.dagger:hilt-compiler:2.48"
+    // implementation "androidx.hilt:hilt-navigation-fragment:1.2.0"
+
+
+    // Testing
+    testImplementation 'junit:junit:4.13.2'
+    androidTestImplementation 'androidx.test.ext:junit:1.1.5'
+    androidTestImplementation 'androidx.test.espresso:espresso-core:3.5.1'
+}
+
+// Apply Hilt plugin if used (must be last)
+// apply plugin: 'dagger.hilt.android.plugin'

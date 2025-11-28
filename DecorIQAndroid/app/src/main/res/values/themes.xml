@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Base application theme. -->
+    <style name="Theme.DecorIQ" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <!-- Primary brand color. -->
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorPrimaryVariant">@color/primary_variant</item>
+        <item name="colorOnPrimary">@color/on_primary</item>
+        <!-- Secondary brand color. -->
+        <item name="colorSecondary">@color/secondary</item>
+        <item name="colorSecondaryVariant">@color/secondary_variant</item>
+        <item name="colorOnSecondary">@color/on_secondary</item>
+
+        <!-- Status bar color. -->
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+        <!-- <item name="android:statusBarColor">@color/status_bar_color</item> -->
+
+
+        <!-- Background colors -->
+        <item name="android:colorBackground">@color/background</item>
+        <item name="colorSurface">@color/surface</item>
+        <item name="colorError">@color/error</item>
+
+        <!-- Text colors -->
+        <item name="colorOnBackground">@color/on_background</item>
+        <item name="colorOnSurface">@color/on_surface</item>
+        <item name="colorOnError">@color/on_error</item>
+
+        <!-- Customize your theme here. -->
+        <!-- For example, set default font, shape appearances, etc. -->
+
+        <!-- Bottom Navigation View style -->
+        <item name="bottomNavigationStyle">@style/Widget.DecorIQ.BottomNavigationView</item>
+
+    </style>
+
+    <!-- Style for BottomNavigationView -->
+    <style name="Widget.DecorIQ.BottomNavigationView" parent="Widget.MaterialComponents.BottomNavigationView.Colored">
+        <item name="materialThemeOverlay">@style/ThemeOverlay.DecorIQ.BottomNavigationView</item>
+        <item name="itemIconTint">@drawable/bottom_nav_item_color_selector</item>
+        <item name="itemTextColor">@drawable/bottom_nav_item_color_selector</item>
+        <item name="android:background">@color/bottom_nav_background</item>
+    </style>
+
+    <!-- ThemeOverlay to ensure proper coloring of BottomNavigationView items -->
+    <style name="ThemeOverlay.DecorIQ.BottomNavigationView" parent="">
+        <item name="colorPrimary">@color/primary</item>
+        <item name="colorOnSurface">@color/bottom_nav_item_unselected</item> <!-- Unselected icon/text color -->
+    </style>
+
+    <!-- Splash Screen Theme (Optional, but good practice) -->
+    <style name="Theme.DecorIQ.Starting" parent="Theme.SplashScreen">
+        <item name="windowSplashScreenBackground">@color/primary</item>
+        <item name="windowSplashScreenAnimatedIcon">@drawable/ic_launcher_foreground</item> <!-- Replace with actual splash icon -->
+        <item name="postSplashScreenTheme">@style/Theme.DecorIQ</item>
+    </style>
+
+</resources>

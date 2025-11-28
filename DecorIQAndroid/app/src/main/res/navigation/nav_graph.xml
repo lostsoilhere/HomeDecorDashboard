@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/homeFragment">
+
+    <!-- Home Screen -->
+    <fragment
+        android:id="@+id/homeFragment"
+        android:name="com.decoriq.ui.home.HomeFragment"
+        android:label="@string/title_home"
+        tools:layout="@layout/fragment_home" />
+
+    <!-- Layouts Screen (for moodboards/generated content) -->
+    <fragment
+        android:id="@+id/layoutsFragment"
+        android:name="com.decoriq.ui.moodboard.MoodboardFragment" <!-- Assuming MoodboardFragment serves this role for now -->
+        android:label="@string/title_layouts"
+        tools:layout="@layout/fragment_moodboard" />
+
+    <!-- Placeholder for "New Design" / Scan flow initiation -->
+    <!-- This might navigate to a StyleQuiz or RoomInput fragment first -->
+    <fragment
+        android:id="@+id/newDesignPlaceholderFragment"
+        android:name="com.decoriq.ui.roominput.RoomInputFragment" <!-- Or a dedicated "start design" fragment -->
+        android:label="@string/title_new_design"
+        tools:layout="@layout/fragment_room_input" />
+
+    <!-- Cart Screen -->
+    <fragment
+        android:id="@+id/cartFragment"
+        android:name="com.decoriq.ui.cart.CartFragment"
+        android:label="@string/title_cart"
+        tools:layout="@layout/fragment_cart" />
+
+    <!-- Profile Screen -->
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.decoriq.ui.profile.ProfileFragment"
+        android:label="@string/title_profile"
+        tools:layout="@layout/fragment_profile" />
+
+    <!-- Other potential destinations (not part of bottom nav directly) -->
+    <fragment
+        android:id="@+id/styleQuizFragment"
+        android:name="com.decoriq.ui.stylequiz.StyleQuizFragment"
+        android:label="@string/label_style_quiz"
+        tools:layout="@layout/fragment_style_quiz" />
+
+    <!-- Add actions to navigate between fragments as needed, e.g. -->
+    <!-- <action android:id="@+id/action_homeFragment_to_styleQuizFragment"
+              app:destination="@id/styleQuizFragment" /> -->
+
+</navigation>

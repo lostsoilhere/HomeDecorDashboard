@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<selector xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Color for selected state -->
+    <item android:color="@color/bottom_nav_item_selected" android:state_checked="true" />
+    <!-- Color for unselected state -->
+    <item android:color="@color/bottom_nav_item_unselected" android:state_checked="false"/>
+    <!-- Default color (optional, can be same as unselected) -->
+    <item android:color="@color/bottom_nav_item_unselected"/>
+</selector>
